@@ -1,2 +1,2 @@
-console.log('aaa')
-alert('test')
+console.log('aaa');
+alert('test');
